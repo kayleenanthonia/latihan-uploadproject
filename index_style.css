@@ -1,0 +1,42 @@
+body {
+    margin: 100px;
+    text-align: center;
+    align-content: center;
+    background-color: rgb(255, 241, 243);
+    
+}
+
+table {
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.bg {
+    background-color: rgb(255, 253, 252);
+    border-radius: 1.5rem;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-left: 60px;
+    margin-right: 60px;
+    box-shadow: 5px 5px 10px 2px rgba(211, 191, 191, 0.5);
+}
+
+th {
+    background-color: rgb(255, 241, 243);
+
+}
+
+td {
+    background-color: rgb(252, 242, 243);
+}
+
+a {
+    color: rgb(136, 83, 92);
+}
+
+button {
+    background-color: rgb(255, 241, 243);
+    border-color: rgb(255, 241, 243);
+    border-radius: 0.5rem;
+}
